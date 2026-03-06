@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522107922874",
+    "project_id": "cat-reloaded-cab79",
+    "storage_bucket": "cat-reloaded-cab79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522107922874:android:f355341cbf16b68fbf9583",
+        "android_client_info": {
+          "package_name": "com.example.week_tow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR177ofejBUvB6zztIU5Nq8AknIKcCwCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
